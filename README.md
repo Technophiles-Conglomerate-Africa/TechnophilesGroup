@@ -1,7 +1,34 @@
-# Technophiles Conglomerate Africa — website
+<p align="center"><img src="src/assets/technophiles_official_logo.png" alt="Technophiles Conglomerate Africa logo" width="420"></p>
+
+# Technophiles Group monorepo
+
+One repository for Technophiles Conglomerate Africa: the group website plus a folder for every venture and group arm. Founder: [Perminus Nyangena](https://perminusnyangena.com). The website code stays at the root, so the existing build keeps working unchanged.
+
+## Ventures and arms
+
+| Folder | Business |
+| --- | --- |
+| [`ventures/AgroEvolution`](ventures/AgroEvolution) | AgroEvolution |
+| [`ventures/RealArtisan`](ventures/RealArtisan) | Real Artisan |
+| [`ventures/EcoCircular`](ventures/EcoCircular) | EcoCircular |
+| [`ventures/SheRise`](ventures/SheRise) | SheRise |
+| [`ventures/HealthConnect`](ventures/HealthConnect) | HealthConnect |
+| [`ventures/FinCleanTech`](ventures/FinCleanTech) | Fin Clean Tech |
+| [`ventures/PrimeSustainable`](ventures/PrimeSustainable) | Prime Sustainable |
+| [`arms/TechnophilesAdvisory`](arms/TechnophilesAdvisory) | Technophiles Advisory |
+| [`arms/FundiAfricaFoundation`](arms/FundiAfricaFoundation) | Fundi Africa Foundation |
+| [`arms/YouthRise`](arms/YouthRise) | YouthRise |
+
+Each venture and arm also has its own repository in the [Technophiles Conglomerate Africa organisation](https://github.com/Technophiles-Conglomerate-Africa).
+
+## Website code
+
+The website code at the root (`src`, `public`, `supabase`, `drizzle`) was imported from [Perminus-Nyangena/TechnophilesAfrica](https://github.com/Perminus-Nyangena/TechnophilesAfrica), which stays synced with Lovable. Changes made in Lovable land there first.
+
+## About the website
 
 Source of [technophilesafrica.com](https://technophilesafrica.com), the public site of
-Technophiles Conglomerate Africa. Founder: **Perminus Nyangena**.
+Technophiles Conglomerate Africa. Founder: **[Perminus Nyangena](https://perminusnyangena.com)**.
 
 Most of the group is being built. Technophiles Advisory is the only part already working
 with clients. The site describes recorded demand and confirmed orders, not completed sales.
