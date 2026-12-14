@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/Technophiles-Conglomerate-Africa/TechnophilesGroup/main/src/assets/ventures/fundi-africa-foundation-logo.png" alt="Fundi Africa Foundation logo" width="240"></p>
+
 # Fundi Africa Foundation
 
 **Training African producers to the standard markets pay for, and proving they reached it.**
@@ -42,7 +44,9 @@ Fundi Africa Foundation is part of [Technophiles Conglomerate Africa](https://gi
 
 * Website: [https://technophilesafrica.com/fundi-africa-foundation](https://technophilesafrica.com/fundi-africa-foundation)
 * Enquiries: contact@technophilesafrica.com
-* Founder: Perminus Nyangena, perminus@technophilesafrica.com
+* Founder: [Perminus Nyangena](https://perminusnyangena.com), perminus@technophilesafrica.com
 * Phone and WhatsApp: +254 722 714 516
 
 > Dedicated repository: [Technophiles-Conglomerate-Africa/FundiAfricaFoundation](https://github.com/Technophiles-Conglomerate-Africa/FundiAfricaFoundation)
+
+<p align="center"><a href="https://technophilesafrica.com"><img src="https://raw.githubusercontent.com/Technophiles-Conglomerate-Africa/TechnophilesGroup/main/src/assets/technophiles_official_logo.png" alt="Technophiles Conglomerate Africa logo" width="260"></a></p>
