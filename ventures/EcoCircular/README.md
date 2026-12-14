@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/Technophiles-Conglomerate-Africa/TechnophilesGroup/main/src/assets/ventures/ecocircular-logo.png" alt="EcoCircular logo" width="240"></p>
+
 # EcoCircular
 
 **Waste intelligence, a digital recycling marketplace and verified diversion credits for African cities.**
@@ -63,7 +65,9 @@ EcoCircular is one of the businesses of [Technophiles Conglomerate Africa](https
 
 * Website: [https://technophilesafrica.com/ecocircular](https://technophilesafrica.com/ecocircular)
 * Enquiries: contact@technophilesafrica.com
-* Founder: Perminus Nyangena, perminus@technophilesafrica.com
+* Founder: [Perminus Nyangena](https://perminusnyangena.com), perminus@technophilesafrica.com
 * Phone and WhatsApp: +254 722 714 516
 
 > Dedicated repository: [Technophiles-Conglomerate-Africa/EcoCircular](https://github.com/Technophiles-Conglomerate-Africa/EcoCircular)
+
+<p align="center"><a href="https://technophilesafrica.com"><img src="https://raw.githubusercontent.com/Technophiles-Conglomerate-Africa/TechnophilesGroup/main/src/assets/technophiles_official_logo.png" alt="Technophiles Conglomerate Africa logo" width="260"></a></p>
