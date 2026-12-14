@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/Technophiles-Conglomerate-Africa/TechnophilesGroup/main/src/assets/ventures/technophiles-advisory-logo.png" alt="Technophiles Advisory logo" width="240"></p>
+
 # Technophiles Advisory
 
 **Operator led advisory for African markets and development capital.**
@@ -53,7 +55,9 @@ Technophiles Advisory is part of [Technophiles Conglomerate Africa](https://gith
 
 * Website: [https://technophilesafrica.com/advisory](https://technophilesafrica.com/advisory)
 * Enquiries: contact@technophilesafrica.com
-* Founder: Perminus Nyangena, perminus@technophilesafrica.com
+* Founder: [Perminus Nyangena](https://perminusnyangena.com), perminus@technophilesafrica.com
 * Phone and WhatsApp: +254 722 714 516
 
 > Dedicated repository: [Technophiles-Conglomerate-Africa/TechnophilesAdvisory](https://github.com/Technophiles-Conglomerate-Africa/TechnophilesAdvisory)
+
+<p align="center"><a href="https://technophilesafrica.com"><img src="https://raw.githubusercontent.com/Technophiles-Conglomerate-Africa/TechnophilesGroup/main/src/assets/technophiles_official_logo.png" alt="Technophiles Conglomerate Africa logo" width="260"></a></p>
