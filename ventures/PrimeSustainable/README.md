@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/Technophiles-Conglomerate-Africa/TechnophilesGroup/main/src/assets/ventures/prime-sustainable-logo.png" alt="Prime Sustainable logo" width="240"></p>
+
 # Prime Sustainable
 
 **Fair credit and micro insurance that help households and small producers absorb shocks.**
@@ -63,7 +65,9 @@ Prime Sustainable is one of the businesses of [Technophiles Conglomerate Africa]
 
 * Website: [https://technophilesafrica.com/prime-sustainable](https://technophilesafrica.com/prime-sustainable)
 * Enquiries: contact@technophilesafrica.com
-* Founder: Perminus Nyangena, perminus@technophilesafrica.com
+* Founder: [Perminus Nyangena](https://perminusnyangena.com), perminus@technophilesafrica.com
 * Phone and WhatsApp: +254 722 714 516
 
 > Dedicated repository: [Technophiles-Conglomerate-Africa/PrimeSustainable](https://github.com/Technophiles-Conglomerate-Africa/PrimeSustainable)
+
+<p align="center"><a href="https://technophilesafrica.com"><img src="https://raw.githubusercontent.com/Technophiles-Conglomerate-Africa/TechnophilesGroup/main/src/assets/technophiles_official_logo.png" alt="Technophiles Conglomerate Africa logo" width="260"></a></p>
